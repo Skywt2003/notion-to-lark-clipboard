@@ -1,0 +1,15 @@
+# Clipboard dumps and derived artifacts
+clipboard_dump_notion/
+clipboard_dump_lark/
+clipboard_dump_*/
+
+# Swift cache and build products
+.swift-cache/
+.build/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
